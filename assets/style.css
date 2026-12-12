@@ -84,7 +84,7 @@ section{padding:64px 0}
 .level-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px 24px; display:flex; flex-direction:column; border-top:5px solid var(--maroon); box-shadow:0 2px 0 var(--line)}
 .level-card:nth-child(2){border-top-color:var(--navy)}
 .level-card:nth-child(3){border-top-color:var(--gold)}
-.level-icon{width:56px;height:56px;border-radius:14px; background:var(--maroon); display:grid; place-items:center; margin-bottom:16px; align-self:flex-start}
+.level-icon{width:56px;height:56px;border-radius:14px; background:var(--maroon); display:grid; place-items:center; margin-bottom:16px; margin-inline-end:auto}
 .level-card:nth-child(2) .level-icon{background:var(--navy)}
 .level-card:nth-child(3) .level-icon{background:var(--gold)}
 .level-icon svg{width:30px;height:30px;color:var(--white)}
