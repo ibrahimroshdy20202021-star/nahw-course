@@ -47,7 +47,7 @@
       <div class="hero-text">
         <span class="eyebrow">دورات مسجّلة على منهج دولة قطر</span>
         <h1>اللغة العربية <em>بشرح يوصّلك للدرجة</em></h1>
-        <p class="lead">دورات مسجّلة في النحو والبلاغة والأدب والقراءة والتعبير، للمرحلتين الإعدادية والثانوية.</p>
+        <p class="lead">دورات مسجّلة على منهج قطر، من الصف التاسع لحد الثاني عشر: فصل أول وفصل ثاني لصفوف النقل، ومنتصف الفصلين للشهادة.</p>
         <p class="lead">تشرح الدرس مرة، تعيده متى شئت، وتراجع قبل الامتحان بالمذكّرات والتدريبات.</p>
         <div class="hero-actions">
           <a class="btn btn-solid" href="#courses">تصفّح الدورات</a>
@@ -77,64 +77,138 @@
   <section class="section" id="courses">
     <div class="wrap">
       <p class="kicker">الدورات المسجّلة</p>
-      <h2>اختر دورة صفّك</h2>
-      <p class="section-lead">كل دورة تشمل شرح المقرر كاملاً، ومذكّرة ملخّصة، وتدريبات محلولة. الوصول مفتوح حتى نهاية امتحاناتك.</p>
+      <h2>اختار صفّك والفصل</h2>
+      <p class="section-lead">دورات على منهج دولة قطر: صفوف النقل (التاسع، العاشر، الحادي عشر) لكل فصل من الفصلين دورة، والشهادة الثانوية (الثاني عشر) لها منتصف الفصل الأول ومنتصف الفصل الثاني. كل دورة فيها دروسها مرتّبة واحدة ورا التانية.</p>
 
-      <div class="filters" role="tablist" aria-label="تصفية الدورات">
-        <button class="chip is-on" data-filter="all" type="button">كل الدورات</button>
-        <button class="chip" data-filter="prep" type="button">المرحلة الإعدادية</button>
-        <button class="chip" data-filter="sec" type="button">المرحلة الثانوية</button>
-        <button class="chip" data-filter="rev" type="button">مراجعة الامتحان</button>
+      <div class="filters" role="tablist" aria-label="تصفية الدورات بالصف">
+        <button class="chip is-on" data-filter="all" type="button">كل الصفوف</button>
+        <button class="chip" data-filter="g9" type="button">التاسع</button>
+        <button class="chip" data-filter="g10" type="button">العاشر</button>
+        <button class="chip" data-filter="g11" type="button">الحادي عشر</button>
+        <button class="chip" data-filter="g12" type="button">الثاني عشر</button>
       </div>
 
-      <div class="cards" id="cards">
+      <div class="cards cards-2" id="cards">
 
-        <article class="card" data-stage="sec">
-          <div class="card-top"><span class="tag">ثانوية</span><span class="grade">الصف العاشر</span></div>
-          <h3>النحو والصرف — الصف العاشر</h3>
-          <p>شرح متكامل لمقرر النحو والصرف للصف العاشر على منهج قطر، من علامات الإعراب حتى الأساليب النحوية، مع تدريبات محلولة على نمط أسئلة الامتحان.</p>
-          <div class="meta"><span>٣٢ درساً</span><span>١٨ ساعة</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">٢٥٠ ر.ق</span><button class="btn btn-small" type="button" data-course="النحو والصرف — الصف العاشر">التفاصيل</button></div>
+        <article class="card" data-grade="g9">
+          <div class="card-top"><span class="tag">فصل أول</span><span class="grade">الصف التاسع</span></div>
+          <h3>الصف التاسع — الفصل الأول</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الأول</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف التاسع — الفصل الأول">سجّل في الدورة</button></div>
         </article>
-
-        <article class="card" data-stage="sec">
-          <div class="card-top"><span class="tag">ثانوية</span><span class="grade">الصف الحادي عشر</span></div>
-          <h3>البلاغة والتحليل الأدبي — الصف الحادي عشر</h3>
-          <p>البلاغة ليست حفظاً؛ نفكّك الصور البيانية والمحسّنات البديعية بأمثلة من النصوص المقررة، ونتدرّب على التحليل الأدبي خطوة بخطوة.</p>
-          <div class="meta"><span>٢٨ درساً</span><span>١٦ ساعة</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">٢٥٠ ر.ق</span><button class="btn btn-small" type="button" data-course="البلاغة والتحليل الأدبي — الصف الحادي عشر">التفاصيل</button></div>
+        <article class="card" data-grade="g9">
+          <div class="card-top"><span class="tag">فصل ثاني</span><span class="grade">الصف التاسع</span></div>
+          <h3>الصف التاسع — الفصل الثاني</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الثاني</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف التاسع — الفصل الثاني">سجّل في الدورة</button></div>
         </article>
-
-        <article class="card" data-stage="sec">
-          <div class="card-top"><span class="tag">ثانوية</span><span class="grade">الصف الثاني عشر</span></div>
-          <h3>الأدب والنصوص — الصف الثاني عشر</h3>
-          <p>جولة منظمة في عصور الأدب العربي ونصوصه المقررة، مع خرائط ذهنية لكل عصر ونماذج تحليل تساعدك على الاسترجاع السريع قبل الامتحان.</p>
-          <div class="meta"><span>٣٠ درساً</span><span>٢٠ ساعة</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">٢٨٠ ر.ق</span><button class="btn btn-small" type="button" data-course="الأدب والنصوص — الصف الثاني عشر">التفاصيل</button></div>
+        <article class="card" data-grade="g10">
+          <div class="card-top"><span class="tag">فصل أول</span><span class="grade">الصف العاشر</span></div>
+          <h3>الصف العاشر — الفصل الأول</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الأول</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف العاشر — الفصل الأول">سجّل في الدورة</button></div>
         </article>
-
-        <article class="card" data-stage="prep">
-          <div class="card-top"><span class="tag">إعدادية</span><span class="grade">الصف التاسع</span></div>
-          <h3>القراءة والتعبير الكتابي — الصف التاسع</h3>
-          <p>تأسيس قوي في فهم المقروء وكتابة التعبير: كيف تقرأ النص بذكاء، وتستخرج الأفكار، وتكتب فقرة مترابطة بلا أخطاء لغوية.</p>
-          <div class="meta"><span>٢٤ درساً</span><span>١٤ ساعة</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">٢٠٠ ر.ق</span><button class="btn btn-small" type="button" data-course="القراءة والتعبير الكتابي — الصف التاسع">التفاصيل</button></div>
+        <article class="card" data-grade="g10">
+          <div class="card-top"><span class="tag">فصل ثاني</span><span class="grade">الصف العاشر</span></div>
+          <h3>الصف العاشر — الفصل الثاني</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الثاني</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف العاشر — الفصل الثاني">سجّل في الدورة</button></div>
         </article>
-
-        <article class="card" data-stage="prep">
-          <div class="card-top"><span class="tag">إعدادية</span><span class="grade">من الأساس</span></div>
-          <h3>تأسيس اللغة العربية</h3>
-          <p>لمن يشعر أن قواعده مهترئة: نبدأ من الصفر — أقسام الكلمة، الجملة، الإعراب المبسط، والإملاء.</p>
-          <div class="meta"><span>٢٠ درساً</span><span>١٢ ساعة</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">١٥٠ ر.ق</span><button class="btn btn-small" type="button" data-course="تأسيس اللغة العربية">التفاصيل</button></div>
+        <article class="card" data-grade="g11">
+          <div class="card-top"><span class="tag">فصل أول</span><span class="grade">الصف الحادي عشر</span></div>
+          <h3>الصف الحادي عشر — الفصل الأول</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الأول</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف الحادي عشر — الفصل الأول">سجّل في الدورة</button></div>
         </article>
-
-        <article class="card" data-stage="rev">
-          <div class="card-top"><span class="tag">مراجعة</span><span class="grade">الصف الثاني عشر</span></div>
-          <h3>مراجعة نهائية مكثّفة — الثاني عشر</h3>
-          <p>تلخيص المنهج، وحلّ امتحانات سابقة، وتوقّع الأسئلة المتكررة مع تصحيح نموذجي.</p>
-          <div class="meta"><span>١٦ درساً</span><span>١٠ ساعات</span><span>مسجّلة</span></div>
-          <div class="card-foot"><span class="price">١٨٠ ر.ق</span><button class="btn btn-small" type="button" data-course="مراجعة نهائية مكثّفة — الثاني عشر">التفاصيل</button></div>
+        <article class="card" data-grade="g11">
+          <div class="card-top"><span class="tag">فصل ثاني</span><span class="grade">الصف الحادي عشر</span></div>
+          <h3>الصف الحادي عشر — الفصل الثاني</h3>
+          <ul class="mini">
+            <li>شرح مقرر الفصل الثاني</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف الحادي عشر — الفصل الثاني">سجّل في الدورة</button></div>
+        </article>
+        <article class="card" data-grade="g12">
+          <div class="card-top"><span class="tag">منتصف أول</span><span class="grade">الصف الثاني عشر</span></div>
+          <h3>الصف الثاني عشر — منتصف الفصل الأول</h3>
+          <ul class="mini">
+            <li>مراجعة منتصف الفصل الأول</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف الثاني عشر — منتصف الفصل الأول">سجّل في الدورة</button></div>
+        </article>
+        <article class="card" data-grade="g12">
+          <div class="card-top"><span class="tag">منتصف ثاني</span><span class="grade">الصف الثاني عشر</span></div>
+          <h3>الصف الثاني عشر — منتصف الفصل الثاني</h3>
+          <ul class="mini">
+            <li>مراجعة منتصف الفصل الثاني</li>
+            <li>وصول طوال العام</li>
+            <li>تصحيح نماذج وتدريبات</li>
+          </ul>
+          <!-- الدروس: لما توصل أسماء الدروس من إبراهيم، شيل hidden وضيف <li> لكل درس بالترتيب -->
+          <div class="lessons" hidden>
+            <b>الدروس</b>
+            <ol class="lesson-list"></ol>
+          </div>
+          <div class="card-foot"><button class="btn btn-small" type="button" data-course="الصف الثاني عشر — منتصف الفصل الثاني">سجّل في الدورة</button></div>
         </article>
 
       </div>
@@ -231,12 +305,14 @@
         <label>الدورة المطلوبة
           <select id="fCourse" name="course" required>
             <option value="">اختار الدورة</option>
-            <option>النحو والصرف — الصف العاشر — ٢٥٠ ر.ق</option>
-            <option>البلاغة والتحليل الأدبي — الصف الحادي عشر — ٢٥٠ ر.ق</option>
-            <option>الأدب والنصوص — الصف الثاني عشر — ٢٨٠ ر.ق</option>
-            <option>القراءة والتعبير الكتابي — الصف التاسع — ٢٠٠ ر.ق</option>
-            <option>تأسيس اللغة العربية — ١٥٠ ر.ق</option>
-            <option>مراجعة نهائية مكثّفة — الثاني عشر — ١٨٠ ر.ق</option>
+            <option>الصف التاسع — الفصل الأول</option>
+            <option>الصف التاسع — الفصل الثاني</option>
+            <option>الصف العاشر — الفصل الأول</option>
+            <option>الصف العاشر — الفصل الثاني</option>
+            <option>الصف الحادي عشر — الفصل الأول</option>
+            <option>الصف الحادي عشر — الفصل الثاني</option>
+            <option>الصف الثاني عشر — منتصف الفصل الأول</option>
+            <option>الصف الثاني عشر — منتصف الفصل الثاني</option>
           </select>
         </label>
         <label>ملاحظة (اختياري)
@@ -304,7 +380,7 @@
       chip.classList.add('is-on');
       var f = chip.dataset.filter;
       cards.forEach(function(card){
-        card.hidden = !(f === 'all' || card.dataset.stage === f);
+        card.hidden = !(f === 'all' || card.dataset.grade === f);
       });
     });
   });
