@@ -248,8 +248,8 @@
       <p class="kicker">آراء الطلاب</p>
       <h2>آراء الطلاب</h2>
       <p class="section-lead">صور آراء الطلاب وأولياء الأمور زي ما وصلتنا.</p>
-      <div class="gallery" role="list" aria-label="صور آراء الطلاب">
-        <figure class="shot">
+      <div class="gallery" role="group" aria-label="صور آراء الطلاب">
+        <figure class="shot" tabindex="0" role="button" aria-label="تكبير صورة رأي الطالب">
           <!-- صورة رأي 1: الملف reviews/review-1.png -->
           <img src="reviews/review-1.png" alt="صورة رأي طالب من الصف الحادي عشر" width="800" height="1000" loading="lazy" decoding="async"
                onload="this.closest('.shot').classList.add('has-img')"
@@ -259,7 +259,7 @@
             <span>مكان صورة الرأي</span>
           </div>
         </figure>
-        <figure class="shot">
+        <figure class="shot" tabindex="0" role="button" aria-label="تكبير صورة رأي الطالب">
           <!-- صورة رأي 2: الملف reviews/review-2.png -->
           <img src="reviews/review-2.png" alt="صورة رأي طالبة من الصف الثاني عشر" width="800" height="1000" loading="lazy" decoding="async"
                onload="this.closest('.shot').classList.add('has-img')"
@@ -269,7 +269,7 @@
             <span>مكان صورة الرأي</span>
           </div>
         </figure>
-        <figure class="shot">
+        <figure class="shot" tabindex="0" role="button" aria-label="تكبير صورة رأي الطالب">
           <!-- صورة رأي 3: الملف reviews/review-3.png -->
           <img src="reviews/review-3.png" alt="صورة رأي طالبة من الصف الثاني عشر" width="800" height="1000" loading="lazy" decoding="async"
                onload="this.closest('.shot').classList.add('has-img')"
@@ -279,7 +279,7 @@
             <span>مكان صورة الرأي</span>
           </div>
         </figure>
-        <figure class="shot">
+        <figure class="shot" tabindex="0" role="button" aria-label="تكبير صورة رأي الطالب">
           <!-- صورة رأي 4: الملف reviews/review-4.png -->
           <img src="reviews/review-4.png" alt="صورة رأي طالبة من الصف الثاني عشر" width="800" height="1000" loading="lazy" decoding="async"
                onload="this.closest('.shot').classList.add('has-img')"
@@ -290,6 +290,7 @@
           </div>
         </figure>
       </div>
+      <p class="gallery-hint">اضغط على أي صورة تشوفها بالحجم الكامل.</p>
     </div>
   </section>
 
@@ -459,6 +460,60 @@
     out.textContent = 'اتفتح واتساب برسالة جاهزة — ابعت الرسالة وهنرد عليك لتأكيد التفعيل.';
     out.className = 'form-note is-ok';
   });
+})();
+</script>
+
+<div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="صورة الرأي بالحجم الكامل">
+  <button class="lb-close" type="button" aria-label="إغلاق">&times;</button>
+  <div class="lb-inner">
+    <img id="lbImg" alt="">
+  </div>
+</div>
+
+<script>
+(function(){
+  var lb = document.getElementById('lightbox');
+  if (!lb) return;
+  var lbImg = document.getElementById('lbImg');
+  var closeBtn = lb.querySelector('.lb-close');
+  var lastFocus = null;
+
+  function open(fig){
+    var img = fig.querySelector('img');
+    if (!img) return;
+    lastFocus = document.activeElement;
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt || 'صورة رأي طالب';
+    lb.hidden = false;
+    lb.setAttribute('aria-hidden', 'false');
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+
+  function close(){
+    if (lb.hidden) return;
+    lb.hidden = true;
+    lb.setAttribute('aria-hidden', 'true');
+    lbImg.removeAttribute('src');
+    document.documentElement.style.overflow = '';
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('.shot').forEach(function(fig){
+    fig.addEventListener('click', function(){ open(fig); });
+    fig.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar'){
+        e.preventDefault();
+        open(fig);
+      }
+    });
+  });
+
+  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); close(); });
+  lb.addEventListener('click', function(e){ if (e.target !== lbImg) close(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
 })();
 </script>
 </body>
