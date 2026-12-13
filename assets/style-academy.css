@@ -154,11 +154,22 @@ p{margin:0 0 12px}
 .foot-col a:hover{color:#fff; text-decoration:underline}
 .copy{margin:28px auto 0; max-width:var(--maxw); padding:18px 20px 0; border-top:1px solid rgba(255,255,255,.18); color:#E7C8D0; font-size:13px}
 
+
+/* course cards v2: صف + فصل + مكان قائمة الدروس */
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card .mini{list-style:none; padding:0; margin:2px 0 14px; font-size:14px; color:#4A4644; display:grid; gap:6px}
+.card .mini li{display:flex; gap:8px; align-items:flex-start; line-height:1.6}
+.card .mini li::before{content:"✓"; color:var(--q); font-weight:800; flex:0 0 auto}
+.lessons{margin:0 0 14px; padding:14px 16px; border:1px dashed #DCC8CE; border-radius:12px; background:var(--soft)}
+.lessons b{display:block; font-size:13.5px; color:var(--q); margin-bottom:8px}
+.lesson-list{margin:0; padding-inline-start:18px; font-size:14px; color:#4A4644; display:grid; gap:6px}
+
 /* ===== responsive ===== */
 @media (max-width:1000px){
   .hero-in{grid-template-columns:1fr; gap:28px; padding:40px 20px 46px}
   .hero-art{order:-1; max-width:560px}
   .cards{grid-template-columns:repeat(2,1fr)}
+  .cards-2{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .two{grid-template-columns:1fr; gap:26px}
   .enroll{grid-template-columns:1fr; gap:26px}
@@ -178,6 +189,7 @@ p{margin:0 0 12px}
   .menu a{padding:10px 8px}
   .section{padding:46px 0}
   .cards{grid-template-columns:1fr}
+  .cards-2{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   .proof-in{grid-template-columns:1fr; gap:0; padding-block:10px}
   .proof-item{border:0; border-top:1px solid rgba(255,255,255,.16); padding:12px 0}
