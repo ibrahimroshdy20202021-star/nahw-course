@@ -112,10 +112,19 @@ p{margin:0 0 12px}
 .teacher-art{background:#39031B; border-radius:18px; padding:26px; display:flex; align-items:center; justify-content:center}
 .teacher-art img{max-width:100%}
 
-/* placeholder */
+/* placeholder (مش مستخدم دلوقتي، سايبينه لو احتجناه) */
 .placeholder{border:2px dashed #D8B9C2; background:#FFFDFD; border-radius:16px; padding:26px}
 .placeholder b{display:block; color:var(--q); font-size:17px; margin-bottom:6px}
 .placeholder p{margin:0; color:var(--muted); font-size:14.5px}
+
+/* ===== آراء الطلاب: جاليري صور ===== */
+.gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:26px}
+.shot{margin:0; background:#FFFDFD; border:1px dashed #DCC8CE; border-radius:18px; padding:12px; display:flex; flex-direction:column; gap:0}
+.shot.has-img{background:#fff; border:1px solid var(--line); box-shadow:0 22px 44px -38px rgba(28,27,26,.55)}
+.shot img{width:100%; height:auto; border-radius:12px; background:var(--soft); display:block}
+.shot .ph{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; aspect-ratio:4/5; border-radius:12px; background:var(--soft); color:#A98A94; font-size:13.5px; font-weight:700}
+.shot.has-img .ph{display:none}
+.shot .ph svg{opacity:.75}
 
 /* faq */
 .faq{display:grid; gap:12px; max-width:860px}
@@ -170,6 +179,7 @@ p{margin:0 0 12px}
   .hero-art{order:-1; max-width:560px}
   .cards{grid-template-columns:repeat(2,1fr)}
   .cards-2{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .two{grid-template-columns:1fr; gap:26px}
   .enroll{grid-template-columns:1fr; gap:26px}
@@ -190,6 +200,8 @@ p{margin:0 0 12px}
   .section{padding:46px 0}
   .cards{grid-template-columns:1fr}
   .cards-2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:78%; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:6px; margin-inline:-20px; padding-inline:20px}
+  .gallery .shot{scroll-snap-align:start}
   .steps{grid-template-columns:1fr}
   .proof-in{grid-template-columns:1fr; gap:0; padding-block:10px}
   .proof-item{border:0; border-top:1px solid rgba(255,255,255,.16); padding:12px 0}
