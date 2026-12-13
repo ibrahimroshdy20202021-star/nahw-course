@@ -1,0 +1,25 @@
+name: fb images
+on:
+  push:
+    paths:
+      - '.github/workflows/fb.yml'
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode and commit
+        run: |
+          set -e
+          python3 -c "import base64,glob,os;os.makedirs('fb',exist_ok=True);[open('fb/'+os.path.basename(f)[:-4],'wb').write(base64.b64decode(open(f).read())) for f in glob.glob('*.png.b64')+glob.glob('fb_src/*.png.b64')]"
+          ls -l fb
+          rm -f ./*.png.b64
+          rm -rf fb_src
+          rm -f .github/workflows/fb.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Add fb images'
+          git push
