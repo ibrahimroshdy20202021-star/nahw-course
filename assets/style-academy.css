@@ -180,6 +180,12 @@ p{margin:0 0 12px}
 .card .mini{list-style:none; padding:0; margin:2px 0 14px; font-size:14px; color:#4A4644; display:grid; gap:6px}
 .card .mini li{display:flex; gap:8px; align-items:flex-start; line-height:1.6}
 .card .mini li::before{content:"✓"; color:var(--q); font-weight:800; flex:0 0 auto}
+
+/* السعر: الريال القطري أساسي، والجنيه المصري تحويل تقديري جنبه */
+.card .price{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin:0 0 12px; color:var(--q); font-weight:800}
+.card .price[hidden]{display:none}
+.card .price .p-qar{font-size:18px}
+.card .price .p-egp{font-size:13.5px; color:var(--muted); font-weight:700}
 .lessons{margin:0 0 14px; padding:14px 16px; border:1px dashed #DCC8CE; border-radius:12px; background:var(--soft)}
 .lessons b{display:block; font-size:13.5px; color:var(--q); margin-bottom:8px}
 .lesson-list{margin:0; padding-inline-start:18px; font-size:14px; color:#4A4644; display:grid; gap:6px}
