@@ -126,6 +126,17 @@ p{margin:0 0 12px}
 .shot.has-img .ph{display:none}
 .shot .ph svg{opacity:.75}
 
+/* تكبير الصورة عند الضغط */
+.shot.has-img{cursor:zoom-in}
+.shot:focus-visible{outline:3px solid var(--q); outline-offset:3px}
+.gallery-hint{margin:14px 0 0; font-size:13.5px; color:var(--muted)}
+.lightbox{position:fixed; inset:0; z-index:120; display:grid; place-items:center; padding:16px; background:rgba(18,16,15,.97)}
+.lightbox[hidden]{display:none}
+.lightbox .lb-inner{max-width:min(760px,100%); display:grid; place-items:center}
+.lightbox img{max-width:100%; max-height:calc(100vh - 92px); max-height:calc(100dvh - 92px); width:auto; height:auto; border-radius:14px; border:2px solid var(--gold); background:#fff; box-shadow:0 30px 70px -30px rgba(0,0,0,.85)}
+.lb-close{position:absolute; top:14px; inset-inline-end:14px; width:44px; height:44px; padding:0; border-radius:50%; border:1.5px solid rgba(255,255,255,.55); background:rgba(0,0,0,.4); color:#fff; font-family:inherit; font-size:26px; line-height:1; cursor:pointer; display:grid; place-items:center}
+.lb-close:hover,.lb-close:focus-visible{background:var(--q); border-color:var(--gold); outline:none}
+
 /* faq */
 .faq{display:grid; gap:12px; max-width:860px}
 .faq details{background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 20px}
@@ -212,4 +223,12 @@ p{margin:0 0 12px}
   .hero-actions .btn{width:100%}
   .card-foot .btn-small{width:auto}
   .foot-logo img{height:48px}
+}
+
+/* lightbox على الموبايل: الصورة بعرض الشاشة كامل */
+@media (max-width:720px){
+  .lightbox{padding:0}
+  .lightbox .lb-inner{max-width:100%}
+  .lightbox img{max-height:calc(100dvh - 56px); border:0; border-radius:0; box-shadow:none}
+  .lb-close{top:10px; inset-inline-end:10px; width:40px; height:40px; font-size:24px; background:rgba(0,0,0,.55)}
 }
